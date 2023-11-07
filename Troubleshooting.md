@@ -16,7 +16,7 @@ autoload files. See this [article](https://www.smashingmagazine.com/2019/03/comp
 The git repository and the source code zip does not contain the generated autoloader files
 but the previously mentioned zip file does.
 
-If you need to get the plugin from git or the source code zip you can manually generated the 
+If you need to get the plugin from git or the source code zip you can manually generate the 
 autoload files in the plugin root with:
 
 ```
