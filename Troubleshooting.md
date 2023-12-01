@@ -4,7 +4,7 @@
 
 If you don't know what Composer and Autoloaders are you probably
 have downloaded the wrong zip file from the Github [releases](https://github.com/findkit/wp-findkit/releases).
-Download a zip named like `findkit.0.1.10.zip` which includes 
+Download a zip named like `findkit-vendor.0.2.1.zip` which includes 
 the autoloading for the classes.
 
 ## Long answer
