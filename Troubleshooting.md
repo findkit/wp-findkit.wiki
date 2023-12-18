@@ -12,7 +12,7 @@ the generated autoloaders for the classes.
 
 The Findkit WordPress plugin uses PSR-4 style autoloading with Composer.
 Which means it should be installed using Composer which generates the
-autoload files. See this [article](https://www.smashingmagazine.com/2019/03/composer-wordpress/) for more information.
+autoload files. Alternatively it is possible download a "vendored" package which includes the generated files. See this [article](https://www.smashingmagazine.com/2019/03/composer-wordpress/) for more information about Composer and WordPress.
 
 The git repository and the source code zip does not contain the generated autoloader files
 but the previously mentioned zip file does.
